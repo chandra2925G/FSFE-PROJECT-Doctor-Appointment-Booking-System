@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Ananya Rao",
+    "specialization": "Cardiologist",
+    "experience": "8 years",
+    "fee": 500
+  },
+  {
+    "id": 2,
+    "name": "Dr. Rahul Sharma",
+    "specialization": "Dentist",
+    "experience": "6 years",
+    "fee": 350
+  },
+  {
+    "id": 3,
+    "name": "Dr. Priya Reddy",
+    "specialization": "Dermatologist",
+    "experience": "7 years",
+    "fee": 400
+  },
+  {
+    "id": 4,
+    "name": "Dr. Kiran Kumar",
+    "specialization": "General Physician",
+    "experience": "10 years",
+    "fee": 300
+  },
+  {
+    "id": 5,
+    "name": "Dr. Sneha Varma",
+    "specialization": "Pediatrician",
+    "experience": "5 years",
+    "fee": 350
+  },
+  {
+    "id": 6,
+    "name": "Dr. Arjun Mehta",
+    "specialization": "Orthopedic",
+    "experience": "9 years",
+    "fee": 450
+  }
+]
