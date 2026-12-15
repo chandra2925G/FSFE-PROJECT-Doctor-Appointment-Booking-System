@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctors | MediBook</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f9fbfd;
+      color: #222;
+      line-height: 1.5;
+    }
+
+    h1, h2 {
+      color: #0b5ed7;
+    }
+
+    nav a {
+      color: #0b5ed7;
+      text-decoration: none;
+      margin-right: 8px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    section {
+      margin-bottom: 28px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #ffffff;
+    }
+
+    caption {
+      text-align: left;
+      font-weight: bold;
+      margin-bottom: 8px;
+      color: #444;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #e7f1ff;
+      color: #111;
+    }
+
+    tr:nth-child(even) td {
+      background-color: #f6f9fc;
+    }
+
+    .available {
+      color: #198754;
+      font-weight: bold;
+    }
+
+    footer {
+      font-size: 0.9em;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MediBook - Doctor Appointment Booking</h1>
+    <nav>
+      <a href="ProjectIndex.html">Home</a> |
+      <a href="DoctorsList(Project).html">Doctors &amp; Slots</a> |
+      <a href="book.html">Book Appointment</a> |
+      <a href="history.html">My Bookings</a>
+    </nav>
+  </header>
+  <hr>
+  <main>
+    <section>
+      <h2>Our Doctors</h2>
+      <table>
+        <caption>Doctor details</caption>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Speciality</th>
+            <th>Experience</th>
+            <th>Qualification</th>
+            <th>Fee (INR)</th>
+            <th>Clinic Hours</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Dr. Anita Rao</td>
+            <td>General Physician</td>
+            <td>12 years</td>
+            <td>MBBS, MD</td>
+            <td>500</td>
+            <td>Mon-Sat, 9:00 AM - 1:00 PM</td>
+          </tr>
+          <tr>
+            <td>Dr. Rahul Verma</td>
+            <td>Cardiology</td>
+            <td>15 years</td>
+            <td>MBBS, DM (Cardiology)</td>
+            <td>900</td>
+            <td>Mon-Fri, 10:00 AM - 2:00 PM</td>
+          </tr>
+          <tr>
+            <td>Dr. Sneha Reddy</td>
+            <td>Dermatology</td>
+            <td>8 years</td>
+            <td>MBBS, MD (Dermatology)</td>
+            <td>700</td>
+            <td>Tue-Sat, 4:00 PM - 8:00 PM</td>
+          </tr>
+          <tr>
+            <td>Dr. Kiran Kumar</td>
+            <td>Pediatrics</td>
+            <td>10 years</td>
+            <td>MBBS, DCH</td>
+            <td>600</td>
+            <td>Mon-Sat, 5:00 PM - 8:00 PM</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Available Appointment Slots</h2>
+      <table>
+        <caption>Slots for the coming days</caption>
+        <thead>
+          <tr>
+            <th>Doctor</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Dr. Anita Rao</td>
+            <td>2026-11-17</td>
+            <td>10:00 AM</td>
+            <td class="available">Available</td>
+            <td><a href="book.html">Book</a></td>
+          </tr>
+          <tr>
+            <td>Dr. Anita Rao</td>
+            <td>2026-11-17</td>
+            <td>11:00 AM</td>
+            <td class="booked">Booked</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>Dr. Rahul Verma</td>
+            <td>2026-11-18</td>
+            <td>10:30 AM</td>
+            <td class="available">Available</td>
+            <td><a href="book.html">Book</a></td>
+          </tr>
+          <tr>
+            <td>Dr. Sneha Reddy</td>
+            <td>2026-11-18</td>
+            <td>5:00 PM</td>
+            <td class="available">Available</td>
+            <td><a href="book.html">Book</a></td>
+          </tr>
+          <tr>
+            <td>Dr. Kiran Kumar</td>
+            <td>2026-11-19</td>
+            <td>6:00 PM</td>
+            <td class="available">Available</td>
+            <td><a href="book.html">Book</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+  <hr>
+  <footer>
+
+    <p>&copy; 2026 MediBook. College project – Full Stack Development (Front End Frameworks).</p>
+  </footer>
+</body>
+</html>
